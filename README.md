@@ -6,6 +6,10 @@
 
 A letter entry of 834 characters, written to `/output/entry.txt` as UTF-8 with no trailing newline added.
 
+## What it writes
+
+Running `main.py` validates the entry against the 1-1000 character gate, then writes it to `/output/entry.txt` as UTF-8, exactly 834 characters, mode 0644, with no trailing newline added. The output is deterministic: every run produces the same bytes.
+
 ## Run it
 
 ```sh
